@@ -1,0 +1,36 @@
+name: Tarea Técnica
+description: Plantilla para tareas de infraestructura, configuración o deuda técnica
+title: "[TECH] - "
+labels: ["tech-task"]
+body:
+  - type: markdown
+    attributes:
+      value: "# Tarea Técnica"
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: "## Objetivo"
+      placeholder: "Describe el objetivo principal de la tarea"
+    validations:
+      required: true
+  - type: textarea
+    id: alcance
+    attributes:
+      label: "## Alcance"
+      placeholder: "Define qué incluye y qué NO incluye esta tarea"
+  - type: textarea
+    id: checklist
+    attributes:
+      label: "## Checklist"
+      placeholder: |
+        - [ ] Configurar...
+        - [ ] Validar...
+  - type: textarea
+    id: definition-of-done
+    attributes:
+      label: "## Definition of Done"
+      value: |
+        - [ ] Configuración completada
+        - [ ] Documentación actualizada
+        - [ ] Validado localmente
+        - [ ] Pipeline exitoso
