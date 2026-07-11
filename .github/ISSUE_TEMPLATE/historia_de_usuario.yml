@@ -1,0 +1,51 @@
+name: Historia de Usuario
+description: Plantilla para nuevas funcionalidades desde la perspectiva del usuario
+title: "[HU] - "
+labels: ["story"]
+body:
+  - type: markdown
+    attributes:
+      value: "# Historia de Usuario"
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: "## Descripción"
+      description: "Define la historia con el formato: Como... Quiero... Para..."
+      placeholder: |
+        Como <tipo de usuario>
+        Quiero <funcionalidad>
+        Para <beneficio>
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: "## Criterios de aceptación"
+      description: "Lista de condiciones que deben cumplirse"
+      placeholder: |
+        - [ ] El usuario puede...
+        - [ ] El sistema debe...
+    validations:
+      required: true
+  - type: textarea
+    id: checklist-tecnica
+    attributes:
+      label: "## Checklist técnica"
+      placeholder: |
+        - [ ] Crear endpoint...
+        - [ ] Implementar lógica...
+  - type: textarea
+    id: definition-of-done
+    attributes:
+      label: "## Definition of Done"
+      value: |
+        - [ ] Código implementado
+        - [ ] Pruebas unitarias
+        - [ ] OpenAPI actualizada
+        - [ ] Pull Request aprobado
+        - [ ] GitHub Actions exitoso
+  - type: textarea
+    id: observaciones
+    attributes:
+      label: "## Observaciones"
+      description: "Notas adicionales o contexto"
